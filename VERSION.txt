@@ -1,0 +1,2 @@
+V11.1 SERIOUS SOLITAIRE FIX
+Solitaire: app layout fixed as separate rows: header, toolbar, board, footer. Prevents all overlaps.
